@@ -1,0 +1,967 @@
+<html lang="en"><head><script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.2kN9-TZiXrM.O/m=gapi_iframes/rt=j/sv=1/d=1/ed=1/rs=AHpOoo_B4hu0FeWRuWHfxnZ3V0WubwN7Qw/cb=gapi.loaded_0?le=scs" async=""></script><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImIxZjQyNzYzZjkzNGExOTQwMWNkOTFhNjdjY2FhNzdiNjIwNWU2N2EiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNzUwMTE3OTcwMjAzMTEzNzcxMyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJmZGQ0MGFlYWJmOTAtcG9rZW1vbl9hZHZlbnR1cmVfdjEwXzEuaHRtbC0zMjMifSwiZXhwIjoxNzY5NjAyNjE2LCJpYXQiOjE3Njk1OTkwMTYsImFsZyI6IlJTMjU2In0.CjRU30ccEHKPal5pSy-jVdpUIev-4jQrUxBgjBpmTJTLRA-41SrxtCBw8H8bVLjF1d_hYybbduAmJcKWfhgJpocPq5VZPTG4szrhu180VH9GE2UUhTnnNq08_fzfuBVSnPQOHNeUo9zbctqBx0JdMJRtycMaSnFr_fEEztwq-6bun88aFG0ZsZFSW4opwRiDuK1rMiZDOwjbY0QSqCbCWxGk2fKL1XZMrYHGCTLD8zI1PzwXy9nuwgOcUFJ10mZ1R2t8aNX4QGPqHQVi6dG5Xn2dsA4fNt3WJYZ9Zx5-twtfAFxoRjuD8vuGBuK0r9TkILoRBoNldFP7RE_IZsTzPw","fdd40aeabf90-pokemon_adventure_v10_1.html-323")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Adventure v10.1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Press Start 2P', cursive; background: #202020; color: #1F2937; user-select: none; overflow: hidden; }
+        .pixel-corners { image-rendering: pixelated; }
+        
+        /* Animations */
+        .anim-float { animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+        .anim-breathe { animation: breathe 2.5s ease-in-out infinite; transform-origin: bottom center; }
+        @keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04, 0.96); } }
+        .anim-hit { animation: hit-flash 0.3s; }
+        @keyframes hit-flash { 0%, 100% { opacity: 1; filter: brightness(1); } 50% { opacity: 0.5; filter: brightness(10) sepia(1) hue-rotate(-50deg) saturate(10); } }
+        .anim-shake-hard { animation: shake-hard 0.4s cubic-bezier(.36,.07,.19,.97) both; }
+        @keyframes shake-hard { 10%, 90% { transform: translate3d(-4px, 4px, 0); } 20%, 80% { transform: translate3d(8px, -8px, 0); } 30%, 50%, 70% { transform: translate3d(-16px, 0, 0); } 40%, 60% { transform: translate3d(16px, 0, 0); } }
+        .modal-bounce { animation: bounce-in 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes bounce-in { 0% { transform: scale(0.8); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+        .anim-throw { animation: throw-ball 1s forwards cubic-bezier(0.19, 1, 0.22, 1); }
+        @keyframes throw-ball { 0% { transform: translate(0, 500px) scale(0.5); opacity: 1; } 50% { transform: translate(100px, -200px) scale(0.8); } 100% { transform: translate(250px, -50px) scale(0.4); opacity: 0; } }
+        .anim-shake { animation: shake-ball 1s ease-in-out 3; }
+        @keyframes shake-ball { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-15deg); } 75% { transform: rotate(15deg); } }
+
+        /* Particles */
+        .projectile { position: absolute; z-index: 40; pointer-events: none; }
+        .part-fire { width: 24px; height: 24px; border-radius: 50%; background: radial-gradient(circle, #fbbf24, #ef4444); box-shadow: 0 0 15px #ef4444; }
+        .part-water { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle, #bfdbfe, #3b82f6); box-shadow: 0 0 15px #3b82f6; opacity: 0.8; }
+        .part-electric { width: 10px; height: 40px; background: #fef08a; box-shadow: 0 0 15px #facc15; transform: rotate(45deg); }
+        .part-rock { width: 30px; height: 30px; background: #57534e; border-radius: 4px; box-shadow: 4px 4px 0 #292524; }
+
+        /* UI */
+        .game-container { background: #F3F4F6; border: 4px solid #374151; border-radius: 12px; box-shadow: 0 0 20px rgba(0,0,0,0.8); overflow: hidden; position: relative; }
+        .battle-scene { position: relative; height: 60%; overflow: hidden; background: linear-gradient(to bottom, #60A5FA 0%, #E0F7FA 50%, #E0F7FA 50%, #f0f0f0 50%); }
+        .battle-ground { position: absolute; bottom: 0; width: 100%; height: 50%; background: #4ADE80; background-image: radial-gradient(#166534 10%, transparent 10%); background-size: 20px 20px; border-top: 4px solid #166534; transform-style: preserve-3d; perspective: 500px; }
+        .platform { position: absolute; background: #dcfce7; border: 3px solid #166534; border-radius: 50%; transform: scaleY(0.4); box-shadow: 0 15px 0 rgba(0,0,0,0.2); }
+        .plat-enemy { top: 30%; right: 10%; width: 160px; height: 80px; }
+        .plat-player { bottom: 15%; left: 10%; width: 200px; height: 100px; }
+        .hp-fill { transition: width 0.2s ease-out, background-color 0.2s; }
+        .damage-text { position: absolute; color: #EF4444; font-size: 32px; font-weight: 900; text-shadow: 3px 3px 0 #000; animation: damage-pop 0.8s forwards; z-index: 50; }
+        @keyframes damage-pop { 0% { opacity: 0; transform: translateY(10px) scale(0.5); } 20% { opacity: 1; transform: translateY(-30px) scale(1.5); } 100% { opacity: 0; transform: translateY(-80px) scale(1); } }
+
+        /* Type Colors */
+        .type-normal { border-color: #A8A878; background: #e6e6c8; color: #444; } .type-fire { border-color: #F08030; background: #ffcfb0; color: #943500; } .type-water { border-color: #6890F0; background: #cce0ff; color: #002d75; } .type-grass { border-color: #78C850; background: #d1ffb8; color: #1e5200; } .type-electric { border-color: #F8D030; background: #fff8b8; color: #6e5a00; } .type-catch { border-color: #ef4444; background: #fca5a5; color: #7f1d1d; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.inset-0{inset:0px}.z-50{z-index:50}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-2{margin-top:0.5rem}.mt-8{margin-top:2rem}.flex{display:flex}.hidden{display:none}.h-\[90vh\]{height:90vh}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.gap-2{gap:0.5rem}.rounded{border-radius:0.25rem}.border-2{border-width:2px}.border-b-4{border-bottom-width:4px}.border-blue-800{--tw-border-opacity:1;border-color:rgb(30 64 175 / var(--tw-border-opacity, 1))}.border-gray-600{--tw-border-opacity:1;border-color:rgb(75 85 99 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-red-950{--tw-border-opacity:1;border-color:rgb(69 10 10 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-red-900{--tw-bg-opacity:1;background-color:rgb(127 29 29 / var(--tw-bg-opacity, 1))}.bg-opacity-80{--tw-bg-opacity:0.8}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-3{padding:0.75rem}.p-8{padding:2rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[8px\]{font-size:8px}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.uppercase{text-transform:uppercase}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.shadow-black{--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.drop-shadow-md{--tw-drop-shadow:drop-shadow(0 4px 3px rgb(0 0 0 / 0.07)) drop-shadow(0 2px 2px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.hover\:brightness-110:hover{--tw-brightness:brightness(1.1);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.active\:translate-y-1:active{--tw-translate-y:0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:border-b-0:active{border-bottom-width:0px}@media (min-width: 768px){.md\:h-\[600px\]{height:600px}.md\:text-5xl{font-size:3rem;line-height:1}}</style><script src="https://apis.google.com/js/api.js?onload=__iframefcb653425" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<body class="bg-gray-900 flex items-center justify-center min-h-screen p-2">
+
+    <div id="modal-layer" class="hidden fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center z-50 p-4 backdrop-blur-sm"></div>
+    <div id="main-content" class="w-full max-w-4xl h-[90vh] md:h-[600px]">
+                <div class="game-container h-full flex flex-col items-center justify-center p-8 bg-gray-800">
+                    <h1 class="text-3xl md:text-5xl text-yellow-400 font-bold mb-2 shadow-black drop-shadow-md text-center">POKÉMON</h1>
+                    <h2 class="text-xs text-gray-400 mb-6">v10.1: Offline PvP</h2>
+                    <div id="online-status" class="mb-4 text-[8px] text-gray-500 font-mono">CONNECTING...</div>
+                    <input type="text" id="p-name" class="bg-gray-700 text-white p-3 rounded mb-4 text-center border-2 border-gray-600 focus:border-blue-500 outline-none uppercase" placeholder="ENTER NAME" maxlength="10">
+                    <button onclick="startGame()" class="bg-blue-600 text-white px-6 py-4 rounded border-b-4 border-blue-800 font-bold hover:brightness-110 active:border-b-0 active:translate-y-1 w-full max-w-xs">START JOURNEY</button>
+                    <div class="flex gap-2 w-full max-w-xs mt-2"><button onclick="downloadGame()" class="bg-gray-600 text-white flex-1 py-2 rounded border-b-4 border-gray-800 font-bold hover:brightness-110 active:border-b-0 text-[10px]">DOWNLOAD</button><button onclick="resetData()" class="bg-red-900 text-white flex-1 py-2 rounded border-b-4 border-red-950 font-bold hover:brightness-110 active:border-b-0 text-[10px]">RESET</button></div>
+                    <p class="text-[10px] text-gray-500 mt-8 font-mono">Dev: Aravind O K</p>
+                </div></div>
+
+    <!-- Firebase -->
+    <script type="module">
+        import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+        import { getAuth, signInAnonymously, signInWithCustomToken } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+        import { getFirestore, doc, setDoc, getDoc, onSnapshot, collection, runTransaction } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+
+        window.initFirebase = async () => {
+            const firebaseConfig = JSON.parse(window.__firebase_config || '{}');
+            const appId = window.__app_id || 'pokemon-adventure';
+            if (firebaseConfig.apiKey) {
+                try {
+                    const app = initializeApp(firebaseConfig);
+                    const auth = getAuth(app);
+                    const db = getFirestore(app);
+                    if (window.__initial_auth_token) await signInWithCustomToken(auth, window.__initial_auth_token);
+                    else await signInAnonymously(auth);
+                    window.GAME_USER = auth.currentUser; window.GAME_DB = db; window.APP_ID = appId; window.IS_ONLINE = true;
+                    window.db_doc = doc; window.db_setDoc = setDoc; window.db_getDoc = getDoc; window.db_onSnapshot = onSnapshot; window.db_runTransaction = runTransaction;
+                    document.getElementById('online-status').innerText = "🟢 ONLINE";
+                    document.getElementById('online-status').className = "mb-4 text-[8px] text-green-400 font-mono";
+                } catch (e) {
+                    window.IS_ONLINE = false;
+                    const el = document.getElementById('online-status'); if(el) el.innerText = "🔴 OFFLINE MODE";
+                }
+            } else { window.IS_ONLINE = false; }
+        };
+        window.initFirebase();
+    </script>
+
+    <script>
+        // --- DATA ---
+        const TYPES = { Normal: { Rock: 0.5, Ghost: 0 }, Fire: { Grass: 2, Ice: 2, Bug: 2, Water: 0.5 }, Water: { Fire: 2, Ground: 2, Rock: 2, Grass: 0.5 }, Electric: { Water: 2, Flying: 2, Ground: 0 }, Grass: { Water: 2, Ground: 2, Rock: 2, Fire: 0.5 }, Ice: { Grass: 2, Ground: 2, Dragon: 2, Fire: 0.5 }, Fighting: { Normal: 2, Rock: 2, Steel: 2 }, Poison: { Grass: 2 }, Ground: { Fire: 2, Electric: 2 }, Flying: { Fighting: 2, Bug: 2, Grass: 2 }, Psychic: { Fighting: 2, Poison: 2 }, Bug: { Grass: 2, Psychic: 2 }, Rock: { Fire: 2, Ice: 2, Flying: 2, Bug: 2 }, Ghost: { Psychic: 2, Ghost: 2 }, Dragon: { Dragon: 2 } };
+        const MOVES = { 'Tackle': { power: 40, type: 'Normal' }, 'Scratch': { power: 40, type: 'Normal' }, 'Vine Whip': { power: 45, type: 'Grass' }, 'Razor Leaf': { power: 55, type: 'Grass' }, 'Ember': { power: 40, type: 'Fire' }, 'Flamethrower': { power: 90, type: 'Fire' }, 'Water Gun': { power: 40, type: 'Water' }, 'Hydro Pump': { power: 110, type: 'Water' }, 'Thunder Shock': { power: 40, type: 'Electric' }, 'Thunderbolt': { power: 90, type: 'Electric' }, 'Shadow Ball': { power: 80, type: 'Ghost' }, 'Rock Throw': { power: 50, type: 'Rock' }, 'Hyper Beam': { power: 150, type: 'Normal' } };
+        const POKEMON = { 'Bulbasaur': { id: 1, type: ['Grass'], hp: 45, atk: 49, def: 49, spd: 45, moves: ['Tackle', 'Vine Whip'], evo: 'Ivysaur', lvl: 16 }, 'Ivysaur': { id: 2, type: ['Grass'], hp: 60, atk: 62, def: 63, spd: 60, moves: ['Tackle', 'Razor Leaf'], evo: 'Venusaur', lvl: 32 }, 'Venusaur': { id: 3, type: ['Grass'], hp: 80, atk: 82, def: 83, spd: 80, moves: ['Razor Leaf', 'Tackle'] }, 'Charmander': { id: 4, type: ['Fire'], hp: 39, atk: 52, def: 43, spd: 65, moves: ['Scratch', 'Ember'], evo: 'Charmeleon', lvl: 16 }, 'Charmeleon': { id: 5, type: ['Fire'], hp: 58, atk: 64, def: 58, spd: 80, moves: ['Scratch', 'Flamethrower'], evo: 'Charizard', lvl: 36 }, 'Charizard': { id: 6, type: ['Fire', 'Flying'], hp: 78, atk: 84, def: 78, spd: 100, moves: ['Flamethrower', 'Scratch'] }, 'Squirtle': { id: 7, type: ['Water'], hp: 44, atk: 48, def: 65, spd: 43, moves: ['Tackle', 'Water Gun'], evo: 'Wartortle', lvl: 16 }, 'Wartortle': { id: 8, type: ['Water'], hp: 59, atk: 63, def: 80, spd: 58, moves: ['Scratch', 'Water Gun'], evo: 'Blastoise', lvl: 36 }, 'Blastoise': { id: 9, type: ['Water'], hp: 79, atk: 83, def: 100, spd: 78, moves: ['Scratch', 'Hydro Pump'] }, 'Pikachu': { id: 25, type: ['Electric'], hp: 35, atk: 55, def: 40, spd: 90, moves: ['Tackle', 'Thunder Shock'], evo: 'Raichu', lvl: 20 }, 'Raichu': { id: 26, type: ['Electric'], hp: 60, atk: 90, def: 55, spd: 110, moves: ['Tackle', 'Thunderbolt'] }, 'Gengar': { id: 94, type: ['Ghost'], hp: 60, atk: 130, def: 60, spd: 110, moves: ['Shadow Ball'] }, 'Onix': { id: 95, type: ['Rock', 'Ground'], hp: 35, atk: 45, def: 160, spd: 70, moves: ['Rock Throw', 'Tackle'] } };
+
+        const AUDIO = { synth: null, init: () => { if(!AUDIO.synth) { Tone.start(); AUDIO.synth = new Tone.PolySynth(Tone.Synth).toDestination(); AUDIO.synth.volume.value = -8; } else { if(Tone.context.state !== 'running') Tone.context.resume(); } }, sfx: { hit: () => AUDIO.play(['C2'], '32n'), super: () => AUDIO.play(['G4', 'C5', 'E5'], '16n'), menu: () => AUDIO.play('G5', '32n'), win: () => AUDIO.play(['C5','E5','G5','C6'], '4n'), catch: () => AUDIO.play(['C5', 'G4', 'E4'], '16n') }, play: (n, d) => AUDIO.synth && AUDIO.synth.triggerAttackRelease(n, d) };
+
+        let state = { player: { name: 'Player', wins: 0 }, team: [], box: [], bag: { potions: 5, balls: 10 }, battleParty: [] };
+        let localBattle = null;
+        let mpUnsub = null;
+        let mpBattleId = null;
+        let mpRole = null;
+        let currentPartyMode = 'single';
+        let p2Party = []; // For local PvP
+
+        const createMon = (name, lvl=5) => { const proto = POKEMON[name]; const calcStat = (base) => Math.floor((2 * base * lvl) / 100) + 5; const hpStat = Math.floor((2 * proto.hp * lvl) / 100) + lvl + 10; return { uuid: crypto.randomUUID(), name, protoId: proto.id, types: proto.type, baseSpd: proto.spd, lvl, maxHp: hpStat, hp: hpStat, atk: calcStat(proto.atk), def: calcStat(proto.def), moves: proto.moves, evo: proto.evo, evoLvl: proto.lvl }; };
+        const wait = (ms) => new Promise(r => setTimeout(r, ms));
+        const downloadGame = () => { const blob = new Blob([document.documentElement.outerHTML], { type: 'text/html' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'pokemon-adventure-v10.1.html'; document.body.appendChild(a); a.click(); document.body.removeChild(a); };
+        const saveData = () => { localStorage.setItem('poke_adv_data', JSON.stringify(state)); };
+        const resetData = () => { localStorage.removeItem('poke_adv_data'); location.reload(); };
+
+        // --- UI ---
+        const ui = document.getElementById('main-content');
+        const modal = document.getElementById('modal-layer');
+        const showModal = (html, cb={}) => { modal.innerHTML = `<div class="bg-gray-800 text-white p-6 rounded-lg border-4 border-gray-600 shadow-2xl w-full max-w-md modal-bounce text-center z-50">${html}</div>`; modal.classList.remove('hidden'); for(let k in cb) { const el = document.getElementById(k); if(el) el.onclick = () => { AUDIO.sfx.menu(); cb[k](); } } };
+        const hideModal = () => modal.classList.add('hidden');
+
+        // --- RENDERERS ---
+        const renderStart = () => {
+            ui.innerHTML = `
+                <div class="game-container h-full flex flex-col items-center justify-center p-8 bg-gray-800">
+                    <h1 class="text-3xl md:text-5xl text-yellow-400 font-bold mb-2 shadow-black drop-shadow-md text-center">POKÉMON</h1>
+                    <h2 class="text-xs text-gray-400 mb-6">v10.1: Offline PvP</h2>
+                    <div id="online-status" class="mb-4 text-[8px] text-gray-500 font-mono">CONNECTING...</div>
+                    <input type="text" id="p-name" class="bg-gray-700 text-white p-3 rounded mb-4 text-center border-2 border-gray-600 focus:border-blue-500 outline-none uppercase" placeholder="ENTER NAME" maxlength="10">
+                    <button onclick="startGame()" class="bg-blue-600 text-white px-6 py-4 rounded border-b-4 border-blue-800 font-bold hover:brightness-110 active:border-b-0 active:translate-y-1 w-full max-w-xs">START JOURNEY</button>
+                    <div class="flex gap-2 w-full max-w-xs mt-2"><button onclick="downloadGame()" class="bg-gray-600 text-white flex-1 py-2 rounded border-b-4 border-gray-800 font-bold hover:brightness-110 active:border-b-0 text-[10px]">DOWNLOAD</button><button onclick="resetData()" class="bg-red-900 text-white flex-1 py-2 rounded border-b-4 border-red-950 font-bold hover:brightness-110 active:border-b-0 text-[10px]">RESET</button></div>
+                    <p class="text-[10px] text-gray-500 mt-8 font-mono">Dev: Aravind O K</p>
+                </div>`;
+            const saved = localStorage.getItem('poke_adv_data');
+            if(saved) { const data = JSON.parse(saved); document.getElementById('p-name').value = data.player.name; }
+        };
+
+        const startGame = () => {
+            const nameInput = document.getElementById('p-name');
+            const saved = localStorage.getItem('poke_adv_data');
+            if (saved) { state = JSON.parse(saved); if(nameInput && nameInput.value.trim() !== "") state.player.name = nameInput.value.trim().toUpperCase(); }
+            else { if(nameInput && nameInput.value.trim() !== "") state.player.name = nameInput.value.trim().toUpperCase(); state.team = [createMon('Pikachu', 5), createMon('Charmander', 5), createMon('Squirtle', 5)]; }
+            saveData(); AUDIO.init(); renderHub();
+        };
+
+        const renderHub = () => {
+            if(mpUnsub) { mpUnsub(); mpUnsub = null; }
+            const teamHtml = state.team.slice(0,3).map(m => `<div class="bg-gray-700 p-2 rounded border border-gray-600 text-center relative"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${m.protoId}.png" class="w-10 h-10 object-contain mx-auto pixel-corners anim-breathe"><p class="text-[8px] mt-1 truncate">${m.name}</p><p class="text-[8px] text-yellow-400">Lv${m.lvl}</p></div>`).join('');
+            ui.innerHTML = `
+                <div class="game-container h-full bg-gray-800 p-4 flex flex-col">
+                    <div class="bg-gray-900 p-3 rounded mb-4 border border-gray-700 flex justify-between text-white items-center"><div><p class="font-bold text-sm">${state.player.name}</p><p class="text-[10px] text-gray-400">Wins: ${state.player.wins}</p></div><button onclick="healTeam()" class="text-[10px] bg-pink-600 px-3 py-1 rounded border-b-2 border-pink-800">Heal All</button></div>
+                    <div class="flex-1 flex flex-col justify-center gap-4 px-8">
+                        <button onclick="renderPartySelection('single')" class="bg-red-500 text-white py-4 rounded-xl border-b-4 border-red-700 font-bold text-lg hover:brightness-110 active:border-b-0 active:translate-y-1">SINGLE PLAYER</button>
+                        <button onclick="handleMultiplayerClick()" class="bg-blue-600 text-white py-4 rounded-xl border-b-4 border-blue-800 font-bold text-lg hover:brightness-110 active:border-b-0 active:translate-y-1 animate-pulse">MULTIPLAYER PvP</button>
+                        <button onclick="renderPartySelection('local_p1')" class="bg-green-600 text-white py-3 rounded-xl border-b-4 border-green-800 font-bold hover:brightness-110 active:border-b-0 active:translate-y-1">LOCAL PvP (OFFLINE)</button>
+                    </div>
+                    <div class="mt-auto"><p class="text-white text-xs mb-2">My Team (${state.team.length})</p><div class="grid grid-cols-3 gap-2">${teamHtml}</div></div>
+                </div>`;
+        };
+
+        const healTeam = () => { state.team.forEach(m => m.hp = m.maxHp); state.box.forEach(m => m.hp = m.maxHp); saveData(); AUDIO.sfx.menu(); renderHub(); };
+        const handleMultiplayerClick = () => { if(!window.IS_ONLINE) { showModal(`<h2>Offline!</h2><p>Online PvP requires internet.</p><p>Use <b>Local PvP</b> to play on this device.</p><button id="btn-ok" class="mt-4 bg-blue-600 w-full rounded py-2">OK</button>`, {'btn-ok': hideModal}); } else { renderPartySelection('multi_online'); } };
+
+        // --- PARTY SELECTION ---
+        const renderPartySelection = (mode) => {
+            currentPartyMode = mode; state.battleParty = []; 
+            const allMons = (mode === 'local_p2') ? [...state.team] : [...state.team, ...state.box]; // Simplification for P2 local, usually P2 would select from pool or standard
+            // For Local P2, let's just give randoms if we want simplicity or re-use P1's box. Let's reuse P1 box for "Pass & Play" context.
+            
+            const title = mode === 'single' ? 'Story Team' : (mode === 'local_p1' ? 'Player 1 Team' : (mode === 'local_p2' ? 'Player 2 Team' : 'Online Team'));
+            const listHtml = allMons.map((m, i) => `<div id="sel-${i}" onclick="toggleSelectParty(${i})" class="bg-gray-700 p-2 rounded border-2 border-gray-600 cursor-pointer flex items-center justify-between hover:bg-gray-600"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${m.protoId}.png" class="w-8 h-8 pixel-corners"><div class="text-left flex-1 ml-2"><p class="text-[10px] font-bold text-white">${m.name}</p><p class="text-[8px] text-gray-400">Lv${m.lvl} - ${m.hp}/${m.maxHp}</p></div><div class="w-4 h-4 rounded-full border border-gray-400 indicator"></div></div>`).join('');
+            
+            ui.innerHTML = `<div class="game-container h-full bg-gray-800 p-4 flex flex-col"><h2 class="text-xl text-yellow-400 mb-2 text-center font-bold">${title}</h2><div class="flex-1 overflow-y-auto gap-2 flex flex-col pr-2">${listHtml || '<p class="text-white text-center">No Pokemon Caught!</p>'}</div><div class="mt-4 flex gap-2"><button onclick="renderHub()" class="bg-gray-600 text-white flex-1 py-3 rounded">Back</button><button id="btn-confirm-party" onclick="confirmParty()" class="bg-green-600 text-white flex-1 py-3 rounded opacity-50 pointer-events-none">Confirm (0/3)</button></div></div>`;
+            window.tempAllMons = allMons;
+        };
+
+        window.toggleSelectParty = (idx) => {
+            const mon = window.tempAllMons[idx]; if(mon.hp <= 0 && currentPartyMode !== 'local_p2') return alert("Fainted!"); // Allow fainted for local p2 maybe? No.
+            const existingIdx = state.battleParty.findIndex(m => m.uuid === mon.uuid);
+            const el = document.getElementById(`sel-${idx}`);
+            if(existingIdx >= 0) { state.battleParty.splice(existingIdx, 1); el.classList.remove('border-yellow-400'); el.querySelector('.indicator').classList.remove('bg-yellow-400'); } 
+            else { if(state.battleParty.length >= 3) return; state.battleParty.push(mon); el.classList.add('border-yellow-400'); el.querySelector('.indicator').classList.add('bg-yellow-400'); }
+            const btn = document.getElementById('btn-confirm-party'); btn.innerText = `Confirm (${state.battleParty.length}/3)`;
+            if(state.battleParty.length > 0) btn.classList.remove('opacity-50', 'pointer-events-none'); else btn.classList.add('opacity-50', 'pointer-events-none');
+        };
+
+        const confirmParty = () => {
+            if(currentPartyMode === 'single') startSinglePlayer3v3();
+            else if(currentPartyMode === 'multi_online') renderMultiplayerMenu();
+            else if(currentPartyMode === 'local_p1') {
+                // Store P1 party, ask P2
+                window.p1Party = [...state.battleParty];
+                // For P2 in local, we just auto-generate randoms to save time or reuse pool. Let's let P2 pick from same pool for fun or randoms.
+                // To keep it simple for "Not working" fix: Auto-gen P2 for quick play or re-render selection.
+                // Re-rendering selection for P2 using P1's box is weird. Let's just generate a strong AI-like team for "Player 2" or clone P1's options.
+                // Better: Pass & Play implies 2 humans. Let's just reload the screen for P2.
+                renderPartySelection('local_p2');
+            }
+            else if(currentPartyMode === 'local_p2') {
+                window.p2Party = [...state.battleParty];
+                startLocalPvP();
+            }
+        };
+
+        // --- LOCAL PVP ---
+        const startLocalPvP = () => {
+            // Setup battle
+            localBattle = { pParty: window.p1Party, eParty: window.p2Party, pActive: 0, eActive: 0, log: "Local Battle!", turn: 'p1', mode: 'pvp' };
+            renderLocalBattle();
+        };
+
+        // --- SINGLE PLAYER 3v3 ---
+        const startSinglePlayer3v3 = () => {
+            const keys = Object.keys(POKEMON);
+            let eParty = [];
+            for(let i=0; i<3; i++) { eParty.push(createMon(keys[Math.floor(Math.random()*keys.length)], Math.max(1, state.battleParty[0].lvl))); }
+            localBattle = { pParty: state.battleParty, eParty: eParty, pActive: 0, eActive: 0, log: "Battle Start!", mode: 'ai' };
+            renderLocalBattle();
+        };
+
+        const renderLocalBattle = () => {
+            const p = localBattle.pParty[localBattle.pActive];
+            const e = localBattle.eParty[localBattle.eActive];
+            const isPvP = localBattle.mode === 'pvp';
+            const turnMsg = isPvP ? (localBattle.turn === 'p1' ? "P1's Turn" : "P2's Turn") : localBattle.log;
+            
+            // For PvP, we flip perspective based on turn? No, split screen style or just static. Static is easier.
+            // Bottom is P1, Top is P2 (Enemy/AI).
+            
+            ui.innerHTML = `
+                <div class="game-container h-full flex flex-col bg-gray-800">
+                    <div class="battle-scene relative">
+                        <div class="battle-ground"></div><div class="platform plat-enemy"></div><div class="platform plat-player"></div>
+                        <div class="absolute top-8 left-4 z-20 bg-white/90 p-2 rounded w-40 shadow-lg">
+                            <div class="text-xs font-bold flex justify-between"><span>${e.name}</span><span class="text-red-500">${isPvP?'P2':'Wild'}</span></div>
+                            <div class="h-2 bg-gray-700 rounded-full mt-1 overflow-hidden"><div class="h-full bg-green-500 hp-fill" style="width:${(e.hp/e.maxHp)*100}%"></div></div>
+                        </div>
+                        <div id="spr-e-con" class="absolute top-[15%] right-[10%] w-32 h-32 flex items-center justify-center"><img id="spr-e" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${e.protoId}.png" class="w-full h-full object-contain pixel-corners anim-float"></div>
+                        <div class="absolute bottom-12 right-4 z-20 bg-white/90 p-2 rounded w-44 shadow-lg">
+                            <div class="text-xs font-bold flex justify-between"><span>${p.name}</span><span class="text-blue-500">P1</span></div>
+                            <div class="h-3 bg-gray-700 rounded-full mt-1 overflow-hidden"><div class="h-full bg-green-500 hp-fill" style="width:${(p.hp/p.maxHp)*100}%"></div></div>
+                            <div class="text-[10px] text-right mt-1 font-mono">${p.hp}/${p.maxHp}</div>
+                        </div>
+                        <div id="spr-p-con" class="absolute bottom-[18%] left-[10%] w-40 h-40 flex items-center justify-center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/${p.protoId}.png" class="w-full h-full object-contain pixel-corners anim-breathe"></div>
+                        <img id="pokeball" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" class="absolute bottom-0 left-10 w-8 hidden z-50">
+                    </div>
+                    <div class="flex-1 bg-gray-900 border-t-4 border-gray-700 p-2 flex flex-col gap-2">
+                        <div class="bg-gray-800 text-white p-2 rounded h-12 flex items-center justify-center text-xs text-center"><span id="battle-log">${turnMsg}</span></div>
+                        <div id="moves-grid" class="grid grid-cols-2 gap-2 h-full"></div>
+                    </div>
+                </div>
+            `;
+            
+            // Buttons logic
+            const activeMon = (isPvP && localBattle.turn === 'p2') ? e : p;
+            const grid = document.getElementById('moves-grid');
+            
+            let buttons = activeMon.moves.map(m => `<button onclick="localMove('${m}')" class="type-${MOVES[m].type.toLowerCase()} border-b-4 rounded font-bold text-[10px] hover:brightness-110">${m}</button>`).join('');
+            
+            if (!isPvP) {
+                // AI Mode: Add Catch/Switch
+                buttons += `<button onclick="localSwitch()" class="bg-blue-600 border-b-4 border-blue-800 rounded font-bold text-xs text-white">SWITCH</button>`;
+                buttons += `<button onclick="localCatch()" class="type-catch border-b-4 rounded font-bold text-xs hover:brightness-110 flex items-center justify-center gap-2">CATCH x${state.bag.balls}</button>`;
+            } else {
+                // PvP Mode
+                // If it's P2 turn, maybe mask UI or confirm pass? For simplicity, just show buttons.
+            }
+            grid.innerHTML = buttons;
+        };
+
+        const localMove = async (m) => {
+            const isPvP = localBattle.mode === 'pvp';
+            document.getElementById('moves-grid').classList.add('opacity-50', 'pointer-events-none');
+            
+            if (isPvP) {
+                if (localBattle.turn === 'p1') {
+                    await execAction(localBattle.pParty[localBattle.pActive], localBattle.eParty[localBattle.eActive], m, true);
+                    if(checkFaint('p2')) return;
+                    localBattle.turn = 'p2';
+                    renderLocalBattle();
+                } else {
+                    await execAction(localBattle.eParty[localBattle.eActive], localBattle.pParty[localBattle.pActive], m, false);
+                    if(checkFaint('p1')) return;
+                    localBattle.turn = 'p1';
+                    renderLocalBattle();
+                }
+            } else {
+                // AI Mode
+                await execAction(localBattle.pParty[localBattle.pActive], localBattle.eParty[localBattle.eActive], m, true);
+                if(checkFaint('ai_e')) return;
+                
+                // AI Turn
+                const e = localBattle.eParty[localBattle.eActive];
+                const eMove = e.moves[Math.floor(Math.random()*e.moves.length)];
+                await execAction(e, localBattle.pParty[localBattle.pActive], eMove, false);
+                if(checkFaint('ai_p')) return;
+                renderLocalBattle();
+            }
+        };
+
+        const checkFaint = (who) => {
+            // who: p1 (Player in PvP), p2 (Enemy in PvP), ai_p (Player in AI), ai_e (Enemy in AI)
+            if (who === 'p2' || who === 'ai_e') {
+                if(localBattle.eParty[localBattle.eActive].hp <= 0) {
+                    const next = localBattle.eParty.findIndex(m => m.hp > 0);
+                    if(next === -1) { endLocalGame(true); return true; }
+                    localBattle.eActive = next;
+                    localBattle.log = "Enemy sent out next Pokemon!";
+                    if(localBattle.mode === 'pvp') localBattle.turn = 'p1'; // Switch doesn't consume turn in this simple ver? or reset?
+                    renderLocalBattle();
+                    return true;
+                }
+            }
+            if (who === 'p1' || who === 'ai_p') {
+                if(localBattle.pParty[localBattle.pActive].hp <= 0) {
+                    const next = localBattle.pParty.findIndex(m => m.hp > 0);
+                    if(next === -1) { endLocalGame(false); return true; }
+                    localBattle.pActive = next;
+                    if(localBattle.mode === 'pvp') localBattle.turn = 'p2';
+                    renderLocalBattle();
+                    return true;
+                }
+            }
+            return false;
+        };
+
+        const localSwitch = () => { /* Simplified switch for AI mode logic exists in v10, keeping it minimal here */ };
+
+        const localCatch = async () => {
+            if(state.bag.balls <= 0) return; state.bag.balls--;
+            const ball = document.getElementById('pokeball');
+            ball.classList.remove('hidden'); ball.classList.add('anim-throw');
+            document.getElementById('moves-grid').classList.add('opacity-50', 'pointer-events-none');
+            await wait(1000); document.getElementById('spr-e').classList.add('opacity-0');
+            ball.style.transform = 'translate(250px, -50px) scale(0.4)';
+            ball.classList.remove('anim-throw'); ball.classList.add('anim-shake');
+            await wait(2000);
+            if(Math.random() < 0.6) {
+                AUDIO.sfx.catch();
+                const c = {...localBattle.eParty[localBattle.eActive]}; c.hp = c.maxHp;
+                if(state.team.length < 3) state.team.push(c); else state.box.push(c);
+                showModal(`<h2>GOTCHA!</h2><p>Caught!</p><button id="ok-c" class="mt-4 bg-blue-600 w-full rounded py-2">Return to Menu</button>`, {'ok-c': () => { hideModal(); renderHub(); }});
+            } else {
+                ball.classList.add('hidden'); document.getElementById('spr-e').classList.remove('opacity-0');
+                renderLocalBattle();
+            }
+        };
+
+        const execAction = async (atk, def, m, isPlayer) => {
+            const log = document.getElementById('battle-log');
+            log.innerText = `${atk.name} used ${m}!`;
+            await wait(500);
+            const dmg = Math.max(1, Math.floor((((2*atk.lvl/5+2)*MOVES[m].power*(atk.atk/def.def))/50+2)));
+            def.hp = Math.max(0, def.hp - dmg);
+            AUDIO.sfx.hit();
+            const target = document.getElementById(isPlayer?'spr-e-con':'spr-p-con');
+            target.classList.add('anim-shake-hard');
+            await wait(500); target.classList.remove('anim-shake-hard');
+        };
+
+        const endLocalGame = (win) => {
+            if(localBattle.mode === 'pvp') {
+                showModal(`<h2>GAME OVER</h2><p>${win ? 'Player 1' : 'Player 2'} Wins!</p><button onclick="quitToHub()" class="mt-4 bg-blue-600 w-full py-2 rounded">Exit</button>`);
+            } else {
+                if(win) {
+                    AUDIO.sfx.win(); state.player.wins++;
+                    state.battleParty.forEach(m => { if(m.hp>0) m.lvl++; m.hp = m.maxHp; });
+                    saveData();
+                    showModal(`<h2>VICTORY!</h2><p>Party Leveled Up!</p><button onclick="quitToHub()" class="mt-4 bg-blue-600 w-full py-2 rounded">Return to Hub</button>`);
+                } else {
+                    state.team.forEach(m => m.hp = m.maxHp);
+                    showModal(`<h2>DEFEAT...</h2><button onclick="quitToHub()" class="mt-4 bg-gray-600 w-full py-2 rounded">Return to Hub</button>`);
+                }
+            }
+        };
+
+        window.quitToHub = () => { hideModal(); renderHub(); };
+
+        // --- MP ONLINE (Existing) ---
+        const renderMultiplayerMenu = () => { if (!window.IS_ONLINE) return alert("Offline"); ui.innerHTML = `<div class="game-container h-full bg-gray-800 p-8 flex flex-col justify-center items-center text-center"><h2 class="text-2xl text-blue-400 mb-2 font-bold">LOBBY</h2><button onclick="hostGame()" class="bg-green-600 text-white w-full max-w-xs py-4 rounded mb-4 border-b-4 border-green-800 font-bold">HOST GAME</button><div class="flex w-full max-w-xs gap-2"><input id="join-code" type="text" placeholder="CODE" class="flex-1 bg-gray-700 text-white text-center p-3 rounded border-2 border-gray-600 outline-none uppercase" maxlength="6"><button onclick="joinGame()" class="bg-yellow-600 text-white px-4 py-3 rounded border-b-4 border-yellow-800 font-bold">JOIN</button></div><button onclick="renderHub()" class="mt-8 text-gray-400 hover:text-white">Back to Hub</button></div>`; };
+        window.hostGame = async () => { const battleId = Math.floor(100000+Math.random()*900000).toString(); mpRole='p1'; mpBattleId=battleId; const ref=window.db_doc(window.GAME_DB,'artifacts',window.APP_ID,'public','data','battles',battleId); await window.db_setDoc(ref,{p1:{name:state.player.name,party:state.battleParty,activeIdx:0},p2:null,status:'waiting',turn:'p1',lastAction:null,timestamp:Date.now()}); ui.innerHTML=`<div class="game-container h-full bg-gray-800 flex flex-col items-center justify-center text-center p-4"><h2 class="text-xl text-white mb-2">Waiting...</h2><div class="bg-blue-900 text-blue-200 text-3xl font-mono p-4 rounded border-2 border-blue-500 mb-4 select-all">${battleId}</div><button onclick="renderHub()" class="mt-8 text-red-400">Cancel</button></div>`; listenToBattle(battleId); };
+        window.joinGame = async () => { const battleId=document.getElementById('join-code').value; mpRole='p2'; mpBattleId=battleId; const ref=window.db_doc(window.GAME_DB,'artifacts',window.APP_ID,'public','data','battles',battleId); await window.db_runTransaction(window.GAME_DB, async(t)=>{ const doc=await t.get(ref); if(!doc.exists()) throw "Err"; t.update(ref,{p2:{name:state.player.name,party:state.battleParty,activeIdx:0},status:'active'}); }); listenToBattle(battleId); };
+        const listenToBattle = (id) => { const ref=window.db_doc(window.GAME_DB,'artifacts',window.APP_ID,'public','data','battles',id); mpUnsub=window.db_onSnapshot(ref,(d)=>{ const data=d.data(); if(!data) return; if(data.status==='active') renderMPBattle(data); else if(data.status==='finished') { showModal(`<h2>GAME OVER</h2><p>${data.winner===mpRole?'You':'Opponent'} Won!</p><button onclick="quitToHub()" class="mt-4 bg-gray-600 w-full py-2 rounded">Exit</button>`); } }); };
+        const renderMPBattle = (data) => {
+            const me = mpRole==='p1'?data.p1:data.p2; const op = mpRole==='p1'?data.p2:data.p1;
+            const mMon = me.party[me.activeIdx]; const oMon = op.party[op.activeIdx];
+            ui.innerHTML = `
+                <div class="game-container h-full flex flex-col bg-gray-800"><div class="battle-scene relative"><div class="battle-ground"></div><div class="platform plat-enemy"></div><div class="platform plat-player"></div>
+                <div class="absolute top-8 left-4 z-20 bg-white/90 p-2 rounded w-40 shadow-lg"><div class="text-xs font-bold">${oMon.name}</div><div class="h-2 bg-gray-700 rounded-full mt-1 overflow-hidden"><div class="h-full bg-green-500 hp-fill" style="width:${(oMon.hp/oMon.maxHp)*100}%"></div></div></div>
+                <div class="absolute top-[15%] right-[10%] w-32 h-32 flex items-center justify-center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${oMon.protoId}.png" class="w-full h-full object-contain pixel-corners anim-float"></div>
+                <div class="absolute bottom-12 right-4 z-20 bg-white/90 p-2 rounded w-44 shadow-lg"><div class="text-xs font-bold">${mMon.name}</div><div class="h-3 bg-gray-700 rounded-full mt-1 overflow-hidden"><div class="h-full bg-green-500 hp-fill" style="width:${(mMon.hp/mMon.maxHp)*100}%"></div></div></div>
+                <div class="absolute bottom-[18%] left-[10%] w-40 h-40 flex items-center justify-center"><img id="spr-p" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/${mMon.protoId}.png" class="w-full h-full object-contain pixel-corners anim-breathe"></div></div>
+                <div class="flex-1 bg-gray-900 border-t-4 border-gray-700 p-2 flex flex-col gap-2"><div class="bg-gray-800 text-white p-2 rounded h-12 flex items-center justify-center text-xs text-center"><span id="mp-log">${data.turn===mpRole?'Your Turn':'Waiting...'}</span></div><div id="mp-grid" class="grid grid-cols-2 gap-2 h-full ${data.turn!==mpRole?'opacity-50 pointer-events-none':''}"></div></div></div>`;
+            document.getElementById('mp-grid').innerHTML = mMon.moves.map(m => `<button onclick="sendMPMove('${m}')" class="type-${MOVES[m].type.toLowerCase()} border-b-4 rounded font-bold text-[10px] hover:brightness-110">${m}</button>`).join('');
+            if(data.lastAction && data.lastAction.timestamp > (window.lp || 0) && data.lastAction.turn !== mpRole) { window.lp = data.lastAction.timestamp; AUDIO.sfx.hit(); document.getElementById('spr-p').parentElement.classList.add('anim-shake-hard'); setTimeout(()=>document.getElementById('spr-p').parentElement.classList.remove('anim-shake-hard'),500); }
+        };
+        window.sendMPMove = async (moveName) => {
+            const ref=window.db_doc(window.GAME_DB,'artifacts',window.APP_ID,'public','data','battles',mpBattleId); const me=mpRole; const op=mpRole==='p1'?'p2':'p1';
+            await window.db_runTransaction(window.GAME_DB, async(t)=>{
+                const d=(await t.get(ref)).data(); if(d.turn!==me) return;
+                const mMon=d[me].party[d[me].activeIdx]; const oMon=d[op].party[d[op].activeIdx];
+                const dmg=Math.floor((((2*mMon.lvl/5+2)*MOVES[moveName].power*(mMon.atk/oMon.def))/50+2));
+                const newHp=Math.max(0,oMon.hp-dmg);
+                d[op].party[d[op].activeIdx].hp=newHp;
+                let up={[`${op}.party`]:d[op].party, turn:op, lastAction:{turn:me,move:moveName,timestamp:Date.now()}};
+                if(newHp<=0) {
+                    let nIdx=-1; for(let i=0;i<d[op].party.length;i++) if(d[op].party[i].hp>0) { nIdx=i; break; }
+                    if(nIdx!==-1) { up[`${op}.activeIdx`]=nIdx; up.lastAction.switch=true; } else { up.status='finished'; up.winner=me; }
+                }
+                t.update(ref,up);
+            });
+        };
+
+        renderStart();
+    </script>
+
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1769599018358" name="I0_1769599018358" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.2kN9-TZiXrM.O%2Fd%3D1%2Frs%3DAHpOoo_B4hu0FeWRuWHfxnZ3V0WubwN7Qw%2Fm%3D__features__#id=I0_1769599018358&amp;_gfid=I0_1769599018358&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=23176529" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
